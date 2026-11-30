@@ -1,7 +1,7 @@
 {
   "name": "ev-ai-marketplace",
   "interface": {
-    "displayName": "ev-ai Marketplace"
+    "displayName": "Evalon AI Marketplace"
   },
   "plugins": [
     {

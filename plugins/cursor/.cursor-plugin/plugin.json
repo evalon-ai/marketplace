@@ -1,14 +1,14 @@
 {
   "name": "ev-ai-agent-hooks",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Layer-3 runtime telemetry hooks (observe-only, fail-open).",
   "author": {
-    "name": "ev-ai",
+    "name": "Evalon AI",
     "email": "support@evalon.ai"
   },
   "license": "Proprietary",
   "keywords": [
-    "ev-ai",
+    "Evalon AI",
     "runtime",
     "telemetry",
     "hooks"

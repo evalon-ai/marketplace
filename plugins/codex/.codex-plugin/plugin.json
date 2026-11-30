@@ -1,23 +1,23 @@
 {
   "name": "ev-ai-agent-hooks",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Layer-3 runtime telemetry hooks (observe-only, fail-open).",
   "author": {
-    "name": "ev-ai",
+    "name": "Evalon AI",
     "email": "support@evalon.ai"
   },
   "license": "Proprietary",
   "keywords": [
-    "ev-ai",
+    "Evalon AI",
     "runtime",
     "telemetry",
     "hooks"
   ],
   "interface": {
-    "displayName": "ev-ai Agent Hooks",
+    "displayName": "Evalon AI Agent Hooks",
     "shortDescription": "Observe-only runtime telemetry hooks for Codex.",
     "longDescription": "Provides Layer-3 runtime telemetry metadata for Codex sessions while keeping execution observe-only and fail-open.",
-    "developerName": "ev-ai",
+    "developerName": "Evalon AI",
     "category": "Developer Tools",
     "capabilities": [
       "Hooks",

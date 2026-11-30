@@ -2,7 +2,7 @@
   "name": "ev-ai-marketplace",
   "description": "Runtime telemetry hooks for Claude Code, Cursor, and Codex.",
   "owner": {
-    "name": "ev-ai",
+    "name": "Evalon AI",
     "email": "support@evalon.ai"
   },
   "plugins": [

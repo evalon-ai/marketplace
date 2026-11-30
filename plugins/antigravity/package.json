@@ -1,0 +1,10 @@
+{
+  "name": "@ev-ai/agent-hook",
+  "version": "1.4.2",
+  "private": true,
+  "evAi": {
+    "launcherProtocol": 1,
+    "minLauncherProtocol": 1,
+    "launcherRevision": 8
+  }
+}
