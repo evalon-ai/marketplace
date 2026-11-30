@@ -1,14 +1,14 @@
 {
   "name": "ev-ai-agent-hooks",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Runtime telemetry hooks (observe-only, fail-open).",
   "author": {
-    "name": "ev-ai",
+    "name": "Evalon AI",
     "email": "support@evalon.ai"
   },
   "license": "Proprietary",
   "keywords": [
-    "ev-ai",
+    "Evalon AI",
     "runtime",
     "telemetry",
     "hooks"
@@ -18,7 +18,7 @@
     "collector_url": {
       "type": "string",
       "title": "Collector URL",
-      "description": "ev-ai collector URL (https://hooks.evalon.ai/<orgToken>/hook); org admins preset it via managed pluginConfigs."
+      "description": "Evalon AI collector URL (https://hooks.evalon.ai/<orgToken>/hook); org admins preset it via managed pluginConfigs."
     }
   }
 }

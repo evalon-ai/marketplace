@@ -1,4 +1,4 @@
-# ev-ai hooks marketplace
+# Evalon AI hooks marketplace
 
 Claude Code / Cursor / Codex / GitHub Copilot plugin marketplace for Layer-3 runtime telemetry.
 
@@ -64,7 +64,7 @@ POSIX commands expand `${CLAUDE_PLUGIN_ROOT}` / `${CURSOR_PLUGIN_ROOT}` / `${PLU
 
 ## Install
 
-Replace `<owner>/<repo>` with this GitHub repo (e.g. `ev-ai/marketplace`).
+Replace `<owner>/<repo>` with this GitHub repo (e.g. `evalon-ai/marketplace`).
 
 ### Claude Code
 
@@ -97,7 +97,7 @@ Project `.claude/settings.json` (commit both keys for collaborators):
 Configure collector URL:
 
 ```bash
-npx -y @ev-ai/agent-hook@1.4.0 configure \
+npx -y @ev-ai/agent-hook@1.4.2 configure \
   --url "https://hooks.evalon.ai/<orgToken>/hook"
 ```
 
@@ -150,7 +150,7 @@ Copilot (CLI, VS Code, Copilot app) has no plugin variables, and enterprise mana
 
 Enable `ev-ai-agent-hooks` from this marketplace, then trust hooks via `/hooks` — install and enable are not enough, and trust is stored against the hook-definition hash. Managed `[hooks]` (MDM / cloud requirements) is trusted by policy and needs no click.
 
-> `allow_managed_hooks_only = true` skips plugin hooks entirely. In an org with that set, put ev-ai on the managed `[hooks]` table instead of this marketplace.
+> `allow_managed_hooks_only = true` skips plugin hooks entirely. In an org with that set, put Evalon AI on the managed `[hooks]` table instead of this marketplace.
 
 Restart runners; confirm events in the collector.
 
@@ -159,7 +159,7 @@ Restart runners; confirm events in the collector.
 If the repo already used file-wiring install, migrate first:
 
 ```bash
-npx -y @ev-ai/agent-hook@1.4.0 migrate-to-plugin
+npx -y @ev-ai/agent-hook@1.4.2 migrate-to-plugin
 ```
 
 Do **not** also keep per-event blocks in runner settings — that double-POSTs.
@@ -181,4 +181,4 @@ This repository doesn't take direct pushes or pull requests. Every change arrive
 1. A maintainer starts the release and another maintainer approves it before anything is published.
 2. Checks run before anything is pushed: identical `dist/` across vendors, version and changelog, no internal references, no secrets.
 3. The release commit is pushed to `release/next`, and its pull request is opened and squash-merged.
-4. The `vX.Y.Z` tag and GitHub Release are created from the merge.
+4. The `vX.Y.Z` GitHub Release is created from the merge with its downloadable files attached, then published, which creates the tag.

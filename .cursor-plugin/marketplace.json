@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/cursor-marketplace.json",
   "name": "ev-ai-marketplace",
   "owner": {
-    "name": "ev-ai",
+    "name": "Evalon AI",
     "email": "support@evalon.ai"
   },
   "metadata": {
