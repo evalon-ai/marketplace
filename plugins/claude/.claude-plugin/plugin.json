@@ -1,6 +1,6 @@
 {
   "name": "ev-ai-agent-hooks",
-  "version": "1.4.2",
+  "version": "1.4.4",
   "description": "Runtime telemetry hooks (observe-only, fail-open).",
   "author": {
     "name": "Evalon AI",

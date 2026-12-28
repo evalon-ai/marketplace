@@ -60,6 +60,19 @@
         ]
       }
     ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'node \"${PLUGIN_ROOT}/dist/launcher.mjs\" --runner codex; exit 0'",
+            "commandWindows": "node (Join-Path (Get-Item Env:PLUGIN_ROOT).Value 'dist/launcher.mjs') --runner codex; exit 0",
+            "timeout": 5,
+            "statusMessage": "ev-ai runtime report"
+          }
+        ]
+      }
+    ],
     "SubagentStart": [
       {
         "hooks": [
