@@ -2,6 +2,15 @@
 
 Release notes for the Evalon AI agent hooks plugins. Each section lists every change included in that release.
 
+## v1.4.4 — 2026-12-28
+
+- Fix the changelog brand check and the Codex egress check
+- agent-hook 1.4.3 (stable)
+
+## v1.4.3 — 2026-11-30
+
+- The contact address is now support@evalon.ai.
+
 ## v1.4.2 — 2026-11-30
 
 - Every plugin ships agent hooks runtime 1.4.2 (was 1.4.0).
